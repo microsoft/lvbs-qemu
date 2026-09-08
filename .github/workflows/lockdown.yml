@@ -13,7 +13,7 @@ jobs:
   action:
     runs-on: ubuntu-latest
     steps:
-      - uses: dessant/repo-lockdown@v2
+      - uses: dessant/repo-lockdown@0b093279a77b44bbc38e85089b5463dd06b4aea4 # v2.2.0
         with:
           pr-comment: |
             Thank you for your interest in the QEMU project.
